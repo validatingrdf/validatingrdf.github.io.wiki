@@ -84,3 +84,5 @@ Viewers/Editors based on shapes:
   - Terms: Create teminologies for reuse according to SKOS standard. Build upon existing terminologies or create new ones. (Is this based on RDForms?)
   - Workbench: Collaboratively manage and publish custom entities using Linked Data. Describe and enrich your entities with metadata.
   - Registry: Harvesting of: DCAT-AP files, CKAN API and INSPIRE sources via the CSW protocol
+- Vitro: https://github.com/vivo-project/Vitro. generic ontology and instance editor. Used in VIVO for science data 
+  - Potentially used in LD4L for library data: https://github.com/ld4l-labs/Vitro
