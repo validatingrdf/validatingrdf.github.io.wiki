@@ -85,4 +85,6 @@ Viewers/Editors based on shapes:
   - Workbench: Collaboratively manage and publish custom entities using Linked Data. Describe and enrich your entities with metadata.
   - Registry: Harvesting of: DCAT-AP files, CKAN API and INSPIRE sources via the CSW protocol
 - Vitro: https://github.com/vivo-project/Vitro. generic ontology and instance editor. Used in VIVO for science data 
-  - Potentially used in LD4L for library data: https://github.com/ld4l-labs/Vitro
+  - Potentially used in LD4L for library data: https://github.com/ld4l-labs/Vitro.
+  - VitroLib uses SHACL as form description language: https://wiki.duraspace.org/display/ld4lLABS/The+VitroLib+Metadata+Editor.
+    See "The SHACL Awakens: A funny thing happened on the way to implementing a metadata application profile in Vitro" at VIVO 2018
