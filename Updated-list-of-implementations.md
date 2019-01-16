@@ -87,4 +87,4 @@ Viewers/Editors based on shapes:
 - Vitro: https://github.com/vivo-project/Vitro. generic ontology and instance editor. Used in VIVO for science data 
   - Potentially used in LD4L for library data: https://github.com/ld4l-labs/Vitro.
   - VitroLib uses SHACL as form description language: https://wiki.duraspace.org/display/ld4lLABS/The+VitroLib+Metadata+Editor.
-    See "The SHACL Awakens: A funny thing happened on the way to implementing a metadata application profile in Vitro" at VIVO 2018
+    See [The SHACL Awakens: A funny thing happened on the way to implementing a metadata application profile in Vitro](http://dx.doi.org/10.6084/m9.figshare.6463277) at VIVO 2018
