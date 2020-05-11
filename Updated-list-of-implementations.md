@@ -58,10 +58,10 @@ Specific shapes
 
 ## Shape Conversion
 
-ShEx: the core can convert between readable (ShEx), JSON (ShExJ), RDF (ShExR)
+ShEx: the core can convert between readable/compact (ShExC), JSON (ShExJ), RDF (ShExR)
 
 SHACL:
-- https://github.com/w3c/shacl/tree/master/shacl-compact-syntax, includes a grammar `SHACLC.g4`. A convertor from SHACLC to SHACL is sorely needed
+- SHACLC https://github.com/w3c/shacl/tree/master/shacl-compact-syntax: https://github.com/TopQuadrant/shacl/tree/master/src/main/java/org/topbraid/shacl/compact, tests at https://github.com/w3c/data-shapes/tree/gh-pages/shacl-compact-syntax/tests
 - https://github.com/AKSW/ShacShifter: "shape shifter" from SHACL to other formats (currently RDForms) by Norman Radtke (@splattater at AKSW)
 - http://labs.sparna.fr/skos-play/convert: from Excel files
 - https://github.com/Informatievlaanderen/OSLO-SpecificationGenerator, and then https://github.com/Informatievlaanderen/OSLO-Generated
