@@ -1,3 +1,18 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Intro](#intro)
+    - [ShEx](#shex)
+    - [SHACL](#shacl)
+    - [Shapes](#shapes)
+    - [Shape Conversion](#shape-conversion)
+    - [Shape Editors, Visualizations](#shape-editors-visualizations)
+    - [Declarative UIs](#declarative-uis)
+
+<!-- markdown-toc end -->
+
+# Intro
+
 Here is an up to date list of ShEx/SHACL implementations. It was started in the book [Validating RDF](http://book.validatingrdf.com):
 - shex: http://book.validatingrdf.com/bookHtml010.html#sec63
 - shacl: http://book.validatingrdf.com/bookHtml011.html#sec124
@@ -62,22 +77,46 @@ Specific shapes
 ShEx: the core can convert between readable/compact (ShExC), JSON (ShExJ), RDF (ShExR)
 
 SHACL:
-- SHACLC https://github.com/w3c/shacl/tree/master/shacl-compact-syntax: https://github.com/TopQuadrant/shacl/tree/master/src/main/java/org/topbraid/shacl/compact, tests at https://github.com/w3c/data-shapes/tree/gh-pages/shacl-compact-syntax/tests
+- SHACLC compact syntax:
+  - spec: https://w3c.github.io/shacl/shacl-compact-syntax/
+  - tests: https://github.com/w3c/shacl/tree/master/shacl-compact-syntax/tests/
+    - formerly at: https://github.com/w3c/data-shapes/tree/gh-pages/shacl-compact-syntax/tests
+  - grammar: https://github.com/w3c/shacl/blob/master/shacl-compact-syntax/SHACLC.g4
+  - blog: https://www.topquadrant.com/technology/shacl/shacl-compact-syntax-quick-tutorial/
+  - source: https://github.com/TopQuadrant/shacl/tree/master/src/main/java/org/topbraid/shacl/compact
+  - command-line: https://gitlab.ontotext.com/yasen.marinov/shaclconvert (ask @VladimirAlexiev if you want to use it)
+  - issues: https://github.com/TopQuadrant/shacl/issues/91, https://github.com/TopQuadrant/shacl/issues/92, https://github.com/TopQuadrant/shacl/issues/93
+  - Emacs: https://github.com/VladimirAlexiev/shaclc-mode (with shots comparing it to SHACL)
 - https://github.com/AKSW/ShacShifter: "shape shifter" from SHACL to other formats (currently RDForms) by Norman Radtke (@splattater at AKSW)
 - http://labs.sparna.fr/skos-play/convert: from Excel files
 - https://github.com/Informatievlaanderen/OSLO-SpecificationGenerator, and then https://github.com/Informatievlaanderen/OSLO-Generated
 
 ## Shape Editors, Visualizations
 
+- YASHE (Yet Another ShEx Editor): https://www.weso.es/YASHE/
+  - Source: https://github.com/weso/YASHE
 - UnSHACLed: a student project at UGent.
   - Demo: https://dubious-developments.github.io/release-candidate/index.html#/ (http://193.190.127.184:8042/auth/ is broken on signin with Gitlab),
-    and http://ecodalo.ilabt.imec.be:8980/#/ (http://dia.test.iminds.be:8901/auth is broken on signin with Gitlab).
+    - And http://ecodalo.ilabt.imec.be:8980/#/ (http://dia.test.iminds.be:8901/auth is broken on signin with Gitlab).
   - Source: https://github.com/dubious-developments/UnSHACLed, https://github.com/dubious-developments/UnSHACLed-collaboration-server, https://github.com/dubious-developments/UnSHACLed-server
+- Allotrope: https://gitlab.com/allotrope-open-source/shape-editor 
+  - Includes a SHACLC convertor
+  - Not quote ready, eg see  https://gitlab.com/allotrope-open-source/shape-editor/issues/5
 - http://publications.europa.eu/eli-validator/display?shapes=http://datashapes.org/schema: shows shapes as HTML
+
+You also should know about:
+- YASGUI SPARQL editor: https://triply.cc/docs/yasgui
+- YATE Turtle editor: https://perfectkb.github.io/yate/
+  - source: https://github.com/perfectkb/yate
+- SGE SPARQL-Generate editor: https://sparql-generate.github.io/sparql-generate-editor/
+  - source: https://github.com/sparql-generate/sparql-generate-editor
+- SPARQL-Generate: https://ci.mines-stetienne.fr/sparql-generate/
+  - Playground: https://ci.mines-stetienne.fr/sparql-generate/playground.html, which allows YATE+SGE etc to: edit queries, documents, Turtle datasets, and shows results
 
 ## Declarative UIs
 
-Viewers/Editors based on shapes:
+**Data** viewers/Editors based on shapes:
+
 - https://github.com/semantifyit/annotation-editor: for schema.org, using SHACL
 - http://rdforms.org/#!templateReference.md, https://bitbucket.org/metasolutions/rdforms/ by MetaSolutions:
   based on its own template definitions, not shapes (ShacShifter can convert to these)
@@ -85,8 +124,13 @@ Viewers/Editors based on shapes:
   - Catalog: Manage and publish datasets according to the DCAT-AP standard. Datasets can be public APIs, data dumps, document collections, etc.
   - Terms: Create teminologies for reuse according to SKOS standard. Build upon existing terminologies or create new ones. (Is this based on RDForms?)
   - Workbench: Collaboratively manage and publish custom entities using Linked Data. Describe and enrich your entities with metadata.
-  - Registry: Harvesting of: DCAT-AP files, CKAN API and INSPIRE sources via the CSW protocol
+  - Registry and harvesting of: DCAT-AP files, CKAN API and INSPIRE sources via the CSVW protocol
 - Vitro: https://github.com/vivo-project/Vitro. generic ontology and instance editor. Used in VIVO for science data 
   - Potentially used in LD4L for library data: https://github.com/ld4l-labs/Vitro.
   - VitroLib uses SHACL as form description language: https://wiki.duraspace.org/display/ld4lLABS/The+VitroLib+Metadata+Editor.
-    See [The SHACL Awakens: A funny thing happened on the way to implementing a metadata application profile in Vitro](http://dx.doi.org/10.6084/m9.figshare.6463277) at VIVO 2018
+  - Paper: [The SHACL Awakens: A funny thing happened on the way to implementing a metadata application profile in Vitro](http://dx.doi.org/10.6084/m9.figshare.6463277), VIVO 2018
+- https://github.com/schimatos/schimatos.org: A SHACL-based Web-Form Generator for Knowledge Graph Editing
+  - demo: http://schimatos.org/
+- https://forms.hypermedia.app 
+  - demo: https://forms.hypermedia.app/playground/
+
